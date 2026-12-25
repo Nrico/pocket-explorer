@@ -1,0 +1,7 @@
+#pragma once
+// Neon cyberpunk palette (RGB565) shared by every board screen.
+namespace neon {
+constexpr uint16_t BG=0x0803, BG2=0x1006, PANEL=0x0802, GRID=0x3008, GRID_HI=0x780F,
+  PINK=0xF81A, HOTPINK=0xFB3D, CYAN=0x07FF, TEAL=0x0577, YELLOW=0xFFE0, GREEN=0x3FE6, PURPLE=0x901F,
+  ORANGE=0xFC40, RED=0xF820, TEXT=0xE73F, MUTED=0x8C5F, DIM=0x4210, DIMCYAN=0x0230, DIMPINK=0x4006;
+}

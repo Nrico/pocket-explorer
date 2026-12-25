@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pocket Explorer: Wi-Fi and Bluetooth finders, a TV remote, hotel Wi-Fi sharing, offline notes and a radio creature game on a tiny board you open from your phone. Install it on a LOLIN S3 Mini Pro from your browser.">
+<title>Pocket Explorer: nine travel tools in one tiny board</title>
+<!-- Flashing code: Espressif esptool-js and esp-flasher-stub (Apache-2.0), pako (MIT and Zlib), atob-lite (MIT). See licenses.txt. -->
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="sign"><b>Pocket Explorer</b><span>Nine tools</span><span>No app</span><span>No internet needed</span></div>
+<header>
+  <div id="intro">
+    <h1>Nine travel tools on a board smaller than a matchbox</h1>
+    <p id="lead">Every tool works from its own little screen and three buttons. Join it with your phone and you get a big one.</p>
+    <div id="panel"><div aria-live="polite"><h2 id="head"></h2><p id="text"></p></div><div id="act"></div></div>
+  </div>
+  <div id="boardside"><div id="board"></div></div>
+  <div id="phoneside"><div class="phone"><iframe src="try/world.html" title="The phone page, working, with made-up signals"></iframe></div>
+    <div id="tabs"><button type="button" data-p="world.html" class="on">Radio World</button><button type="button" data-p="dashboard.html">Dashboard</button></div></div>
+</header>
+<main>
+  <section id="roles">
+    <h2>What each tool does, and where</h2>
+    <p>Pick a tool to see it on the board above. The signals shown on this page are made up.</p>
+    <div class="scroll"><table><thead><tr><th>Tool</th><th>On the board alone</th><th>With your phone</th></tr></thead><tbody id="tools"></tbody></table></div>
+  </section>
+  <section id="connect">
+    <h2>Connecting your phone</h2>
+    <ol>
+      <li><b>Find the name and key</b>On the board, open <b>Device info</b>. It shows its Wi-Fi name, such as Pocket-1a2b, and a key that only your board has.</li>
+      <li><b>Join that Wi-Fi</b>Use the key as the password. If your phone says there’s no internet, stay connected.</li>
+      <li><b>Open 192.168.4.1</b>That’s the dashboard. Add <b>/world</b> for the creatures. Bookmark both.</li>
+    </ol>
+    <p>The board’s own Wi-Fi is the only way in. Someone on the hotel network can’t open your dashboard, even while the board is connected to it.</p>
+  </section>
+  <section id="creatures">
+    <h2>Radio World</h2>
+    <p>Every Wi-Fi network and Bluetooth gadget around you becomes a creature. A router is a golem, a printer is an imp. There are 45 kinds to find, on the board’s screen or a wider world on your phone.</p>
+    <ul id="shots"></ul>
+  </section>
+  <section id="honest">
+    <h2>What it listens to</h2>
+    <p>It reads what nearby devices already announce to everyone: names, signal strength, and how many packets went by. It doesn’t read messages, join networks by itself, crack passwords or interfere with anyone. Your notes, journal and saved Wi-Fi passwords are stored on the board and nowhere else, and they aren’t encrypted, so look after it as you would a notebook.</p>
+    <p>Some places have rules about radios, planes above all. Follow them.</p>
+  </section>
+  <section id="how">
+    <div><h2>Buttons</h2><p>The outer buttons move up and down, the middle one selects. Hold the middle button to go back. Turn the board and the picture turns with it.</p></div>
+    <div><h2>Which screen do you have?</h2>
+      <p>These boards come with more than one kind of screen. If yours isn’t recognized, the first start shows test cards. Press any button on the board while the card has <b>no red edge</b>. The wrong ones are black, scrambled or have a thin red edge.</p>
+      <p>To choose again, hold the right button while you plug the board in.</p></div>
+    <div><h2>If the board isn’t found</h2>
+      <p>Try another USB cable, since some only carry power. Close any other program that is talking to the board.</p>
+      <p>Still nothing? Unplug it, hold the left button while you plug it back in, then let go and press Install. After installing this way, unplug it and plug it in again.</p></div>
+  </section>
+  <footer><a href="https://github.com/Nrico/pocket-explorer">Where to buy the board, how it works and the source code</a></footer>
+</main>
+<script>/*ESPTOOL*/</script>
+<script>/*DATA*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
